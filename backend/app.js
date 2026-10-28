@@ -1,11 +1,11 @@
 import bodyParser from "body-parser";
 import express from "express";
 import logger from "morgan";
-import userRoute from "./routes/user.js"; // userRoute là router, do export default nên có thể đổi tên
-import cartRoute from "./routes/cart.js";
-import productRoute from "./routes/product.js";
-import orderRoute from "./routes/order.js";
-import authRoute from "./routes/auth.js";
+import userRoute from "./backend/routes/user.js"; // userRoute là router, do export default nên có thể đổi tên
+import cartRoute from "./backend/routes/cart.js";
+import productRoute from "./backend/routes/product.js";
+import orderRoute from "./backend/routes/order.js";
+import authRoute from "./backend/routes/auth.js";
 
 const app = express();
 

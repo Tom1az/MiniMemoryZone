@@ -8,15 +8,11 @@ const saltRounds = 10;
 const Users = db.orm.public.Users;
 
 const encodedToken = (userID) => {
-  return jwt.sign(
-    {
-      iss: "Nghia Tran",
-      sub: userID,
-      iat: new Date().getTime(),
-      exp: new Date().setDate(new Date().getDate() + 3),
-    },
-    process.env.JWT_SECRET,
-  );
+  return jwt.sign({ sub: String(userID) }, process.env.JWT_SECRET, {
+    issuer: "Nghia Tran",
+    algorithm: "HS256",
+    expiresIn: "3d",
+  });
 };
 
 async function createUser(data) {

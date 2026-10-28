@@ -1,0 +1,9 @@
+node_modules/
+yarn.lock
+.env
+dist/
+backend/src/prisma/contract.d.ts
+backend/src/prisma/contract.json
+.vscode/
+.idea/
+qodana.yaml

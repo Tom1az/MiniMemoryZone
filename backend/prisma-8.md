@@ -11,7 +11,7 @@ This project is set up for PostgreSQL. Prisma ORM also supports other databases.
 
 ## Your data contract
 
-Your data contract is the heart of your application. It lives at [`src/prisma/contract.prisma`](src/prisma/contract.prisma) and describes your models:
+Your data contract is the heart of your application. It lives at [`backend/src`](backend/src/prisma/contract.prisma) and describes your models:
 
 ```prisma
 model User {
@@ -85,15 +85,15 @@ yarn prisma migration status    # Show migration status
 
 | File | Purpose |
 |---|---|
-| [`src/prisma/contract.prisma`](src/prisma/contract.prisma) | Your data contract — define your models here |
+| [`backend/src`](backend/src/prisma/contract.prisma) | Your data contract — define your models here |
 | [`prisma.config.ts`](prisma.config.ts) | CLI configuration |
-| [`src/prisma/db.ts`](src/prisma/db.ts) | Database client — `import { db } from './src/prisma/db'` |
-| `src/prisma/contract.json` | Compiled contract (generated) |
-| `src/prisma/contract.d.ts` | Contract types (generated) |
+| [`backend/src`](backend/src/prisma/db.ts) | Database client — `import { db } from './src/prisma/db'` |
+| `backend/src` | Compiled contract (generated) |
+| `backend/src` | Contract types (generated) |
 
 ### Workflow
 
-1. Edit [`src/prisma/contract.prisma`](src/prisma/contract.prisma) to add or change models.
+1. Edit [`backend/src`](backend/src/prisma/contract.prisma) to add or change models.
 2. Run `yarn prisma contract emit` to regenerate the contract.
 3. Query your models — your IDE will autocomplete everything.
 
