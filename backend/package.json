@@ -8,8 +8,8 @@
   "license": "MIT",
   "scripts": {
     "start": "node app.js",
-    "dev": "nodemon app.js",
-    "contract:emit": "prisma contract emit"
+    "dev": "/node_modules/.bin/nodemon app.js",
+    "contract:emit": "/node_modules/.bin/prisma contract emit"
   },
   "dependencies": {
     "@prisma/orm-postgres": "^8.0.0-rc.11",
